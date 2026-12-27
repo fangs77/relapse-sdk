@@ -1,0 +1,14 @@
+[package]
+name = "relapse-sdk"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Rust SDK for Relapse: connect to running clients, run scripts, manage profiles and configuration, launch profiles."
+license = "GPL-3.0-or-later"
+readme = "README.md"
+keywords = ["relapse", "sdk", "ipc"]
+categories = ["api-bindings"]
+
+[dependencies]
+libc = "0.2"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
